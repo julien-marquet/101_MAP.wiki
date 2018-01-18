@@ -5,7 +5,7 @@
    * Format : `{type: [String], token: [token]}`
 *  _**user.getted.infos**_: Send user infos fetched from the api
    * Format : `[Api object]`
-
+----------------------
 
 *  _**error**_: report any error linked to the current session
    * Format : `[Error description]`
