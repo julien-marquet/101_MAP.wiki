@@ -7,6 +7,8 @@
    * Format : `{type: [String], token: [token]}`
 *  _**user.getted.infos**_: Send user infos fetched from the api
    * Format : `[Api object]`
+*  _**error.fetch**_: When a fetch to the api failed
+   * Format : `[Error]`
 # Listened by the server
 *  _**user.get.infos**_: Received when the client wants to receive a user infos
    * Format : `{userId: [Number], userToken: [token]}`
