@@ -9,4 +9,4 @@
    * Format : `[Api object]`
 # Listened by the server
 *  _**user.get.infos**_: Received when the client wants to receive a user infos
-   * Format : `{userId: [Number], userToken: [token]}
+   * Format : `{userId: [Number], userToken: [token]}`
